@@ -6,7 +6,7 @@ Mapping a legacy chart of accounts to a new ERP or EPM chart is one of the longe
 1. **Extract** the legacy chart with names, types, balances and activity for the last 12 months.
 2. **Remove** accounts with no balance and no activity. They often make up a large part of the chart.
 3. **Group** by account type (asset, liability, equity, revenue, expense) so matches stay within the right type.
-4. **Suggest matches** with text similarity on account names, then rank by confidence. See lab 39 in [financeaidata](https://github.com/krishnafitech/financeaidata), which compares word overlap, TF-IDF and fuzzy matching.
+4. **Suggest matches** with text similarity on account names, then rank by confidence. Compare word overlap, TF-IDF and fuzzy matching before choosing one.
 5. **Review** low-confidence matches with accountants. Never auto-accept below an agreed confidence.
 6. **Test** by mapping a full trial balance and checking totals by type and entity.
 

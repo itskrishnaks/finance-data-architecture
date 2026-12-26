@@ -22,11 +22,10 @@ Finance systems architects, FP&A leads, ERP and EPM consultants, and data engine
 - No client architectures or data are included.
 
 ## Related
-- [financeaidata](https://github.com/krishnafitech/financeaidata): 40 Python ML labs for ERP, EPM and FP&A
 - [finance-ai-agents](https://github.com/krishnafitech/finance-ai-agents)
 - [adaptive-planning-toolkit](https://github.com/krishnafitech/adaptive-planning-toolkit)
 - [workday-integration-patterns](https://github.com/krishnafitech/workday-integration-patterns)
 
 ## License
 
-MIT. Copyright (c) 2026 Krishna Singh. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
+MIT. Copyright (c) 2026 krishnafitech. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).

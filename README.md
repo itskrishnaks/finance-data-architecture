@@ -22,10 +22,10 @@ Finance systems architects, FP&A leads, ERP and EPM consultants, and data engine
 - No client architectures or data are included.
 
 ## Related
-- [finance-ai-agents](https://github.com/krishnafitech/finance-ai-agents)
-- [adaptive-planning-toolkit](https://github.com/krishnafitech/adaptive-planning-toolkit)
-- [workday-integration-patterns](https://github.com/krishnafitech/workday-integration-patterns)
+- finance-ai-agents
+- adaptive-planning-toolkit
+- workday-integration-patterns
 
 ## License
 
-MIT. Copyright (c) 2026 krishnafitech. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).
+MIT. Copyright (c) 2026. You may use, change and share this code if you keep the copyright notice. See [LICENSE](LICENSE).

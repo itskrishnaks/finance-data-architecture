@@ -28,4 +28,4 @@ flowchart LR
 4. Log inputs, outputs and approvals so the result can be audited.
 5. Do not send personal data (salaries, names) to an external model unless policy allows it.
 
-Working examples are in [finance-ai-agents](https://github.com/krishnafitech/finance-ai-agents).
+Working examples are in finance-ai-agents.
